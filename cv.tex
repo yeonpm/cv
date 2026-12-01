@@ -198,9 +198,8 @@
         \begin{itemize}[label={-}, noitemsep, topsep=2pt]
             \item 오케스트레이션: 접수→총괄→전문가(기획·디자인·개발·QA 등 21개 역할) 위임 구조와 인계·보고 양식 정립, 작업 위험도에 따라 모델·추론 수준을 골라 병렬 하위 에이전트로 실행
             \item 품질 게이트: 구현과 검증을 분리해 독립 QA 통과 전 완료 금지, Git 연동 배포만 허용하고 원격 커밋–배포 SHA 대조와 운영 동작 확인까지 마쳐야 배포 완료로 기록
-            \item 자체 Agent Skills 제작: 결정 사항을 선택지·추천안 문서로 모아 고르면 응답 프롬프트가 자동 복사되는 결정 문서(dcfy), 개수 지정 디자인 시안 생성(lookfy), 단독 HTML 보고서 자동 검증(htmlfy) 등
+            \item 자체 Agent Skills 제작·공개(\href{https://github.com/yeonpm/agent-skills}{github.com/yeonpm/agent-skills}): 미결 결정을 선택지·추천안 HTML로 모으는 결정 문서(dcfy), 개수 지정 디자인 시안(lookfy), 단독 HTML 보고서 생성·자동 검증(htmlfy) 등 5종을 설치 스크립트·공통 설정·환경 점검(doctor)·단위 테스트를 갖춘 이식 가능한 형태로 정리
             \item 노션·지라 대신 로컬 파일 기반 작업 추적 도구(grepa)와 다중 저장소 문서 허브를 만들어, 에이전트가 바로 읽고 고칠 수 있는 단일 기록 지점 구성
-            \item 도구 이관: Codex 대화 1,207건을 검색 가능한 아카이브로 옮기고, 정기 작업을 launchd 기반 자동화로 전환
         \end{itemize}
 
         \item \textbf{campustival — 대학 축제 탐색 서비스} \hfill 2026 3Q -- 현재 \\
